@@ -3,10 +3,10 @@
 Reproducible Python environment with **Nix + uv**
 
 ```console
-nix develop -c zsh
+$ nix develop -c zsh
 
-cd chapter_02
+$ cd chapter_02
 
-uv sync
+$ uv sync
 ```
 
